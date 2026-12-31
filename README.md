@@ -1,5 +1,7 @@
 # Mitochondrial Membrane Potential Fluorescence Analysis for Fiji
 
+[![DOI](https://zenodo.org/badge/github/1284520445.svg)](https://doi.org/10.5281/zenodo.25822435)
+
 A collection of semi-automated Fiji/ImageJ macros for quantifying mitochondrial membrane potential (MMP)-associated fluorescence from tetramethylrhodamine ethyl ester (TMRE)-labelled microscopy images.
 
 The macros provide a guided workflow for mitochondrial segmentation, fluorescence quantification, manual background ROI selection and export of results for downstream analysis.
@@ -74,7 +76,7 @@ These measurements can be used to calculate background-corrected TMRE fluorescen
 
 ## Citation
 
-If you use these macros in your research, please cite the corresponding Zenodo software record.
+If you use these macros in your research, please cite the corresponding Zenodo software record: https://doi.org/10.5281/zenodo.25822435
 
 
 ## Feedback
